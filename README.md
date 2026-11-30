@@ -18,10 +18,6 @@
   <img src="medias/recherche-etiquette.gif" width="800" alt="Recherche d'un vin épicé sur téléphone, fiche du vin, puis étiquette et contre-étiquette de la bouteille en 3D">
 </p>
 
-<p align="center">
-  ▶️ <a href="medias/presentation.mp4"><strong>Voir la présentation vidéo (1 min 16, sans son)</strong></a>
-</p>
-
 > Ce dépôt présente le projet. **Le code source est privé.** Je peux montrer l'application et le code pendant un entretien : [contactez-moi sur LinkedIn](https://www.linkedin.com/in/arnaud-de-kertanguy-76a3191a3/).
 
 **Sommaire :** [Le problème](#le-problème) · [En salle](#en-salle-sur-le-téléphone-du-serveur) · [En cave](#en-cave-pour-le-gérant) · [Études de cas](#études-de-cas) · [Architecture](#architecture) · [Tests](#tests) · [Auteur](#auteur)
